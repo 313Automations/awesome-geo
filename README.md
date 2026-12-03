@@ -54,6 +54,8 @@ Training crawlers, AI search crawlers and user-triggered fetchers do different j
 - [llms.txt proposal](https://llmstxt.org/) - A Markdown file at `/llms.txt` that summarises a site and links its key pages for AI agents. A proposal, not a confirmed ranking or citation signal.
 - [Schema.org](https://schema.org/) - The shared vocabulary behind JSON-LD structured data, for example [Organization](https://schema.org/Organization), [LocalBusiness](https://schema.org/LocalBusiness) and [FAQPage](https://schema.org/FAQPage).
 - [IndexNow](https://www.indexnow.org/) - Notify participating search engines (Microsoft Bing, Naver, Seznam.cz, Yandex, Yep) when URLs change.
+- [Cloudflare Content Signals Policy](https://blog.cloudflare.com/content-signals-policy/) - Adds a `Content-Signal` line to robots.txt for three uses: `search`, `ai-input` (grounding and AI answers) and `ai-train`. A stated preference, not a technical block.
+- [IETF AI Preferences vocabulary (draft)](https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/) - Work-in-progress standard for declaring whether content may be used for AI training and search. Not final; expect changes.
 
 ## Research
 
@@ -90,13 +92,14 @@ AI answers about businesses lean on consistent facts across trusted profiles.
 
 - [Google Business Profile](https://business.google.com/) - Business details used across Google Search and Maps.
 - [Bing Places for Business](https://www.bing.com/forbusiness) - Business listings for Bing and Microsoft services.
-- [Apple Business Connect](https://businessconnect.apple.com/) - Place cards in Apple Maps, Siri and Spotlight.
+- [Apple Business](https://business.apple.com/) - Place cards in Apple Maps, Siri and Spotlight. Replaced Apple Business Connect.
 - [Wikidata](https://www.wikidata.org/) - Open knowledge base of entities, used widely as a reference for organisations and people.
 
 ## Measurement
 
 - **Google Search Console**: AI Overviews and AI Mode appearances are included in the Performance report under the Web search type ([source](https://developers.google.com/search/docs/appearance/ai-features)).
 - **ChatGPT referrals**: ChatGPT adds `utm_source=chatgpt.com` to referral links, so they can be segmented in analytics ([source](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq)).
+- **Bing AI Performance**: Bing Webmaster Tools reports citations in Microsoft Copilot, AI summaries in Bing and select partners, with cited pages and sampled grounding queries. It does not show clicks ([source](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview)).
 - **Prompt testing**: Run the same buyer questions in each assistant monthly and record whether you are mentioned, cited with a link or missing. The [GEO Prompt Library](https://huggingface.co/datasets/313Automations/geo-prompt-library-by-industry) is a starting set.
 
 ## Contributing
