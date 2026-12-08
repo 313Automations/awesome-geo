@@ -85,6 +85,7 @@ Infrastructure:
 - [FAQ and FAQPage Schema Examples](https://huggingface.co/datasets/313Automations/faq-schema-examples-service-businesses) - 45 answer templates with JSON-LD.
 - [Local SEO Checklist for Service Businesses](https://huggingface.co/datasets/313Automations/local-seo-checklist-service-businesses) - Business profiles, reviews, NAP and tracking.
 - [llms.txt examples](https://github.com/313Automations/llms-txt-examples) - Example files for 10 business types and a validator.
+- [Akii AI Visibility skill](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/skills/ai-visibility/SKILL.md) - Open-source Claude Code workflow for mapping public AI-search signals by engine and labeling the resulting proxy estimates.
 
 ## Entity and local presence
 
