@@ -69,6 +69,7 @@ Free, browser-based:
 - [AI Crawler robots.txt Checker](https://huggingface.co/spaces/313Automations/ai-crawler-robots-checker) - Paste a robots.txt and see which of 27 AI crawlers can read your site.
 - [llms.txt Generator](https://huggingface.co/spaces/313Automations/llms-txt-generator) - Build a valid llms.txt with checks.
 - [GEO Readiness Checklist](https://huggingface.co/spaces/313Automations/geo-readiness-checklist) - 20 checks for AI search readiness.
+- [Agent Ready](https://makeagentready.tech/) - Scan a URL for AI crawler restrictions and page content that answer engines can read.
 - [Local Business Schema Generator](https://huggingface.co/spaces/313Automations/local-business-schema-generator) - LocalBusiness JSON-LD with hours, coordinates and sameAs.
 - [Rich Results Test](https://search.google.com/test/rich-results) - Google's tester for structured data that can produce rich results.
 - [Schema Markup Validator](https://validator.schema.org/) - Validate any schema.org markup, not only Google-supported types.
